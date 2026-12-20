@@ -1,0 +1,21 @@
+# Mac
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Test
+DerivedData/
+TestResults/
+
+# 本机离线构建辅助
+vendor/
+build/
+backup/
+_disabled_resources/
