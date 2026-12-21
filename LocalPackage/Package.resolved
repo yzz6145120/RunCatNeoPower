@@ -1,5 +1,5 @@
 {
-  "originHash" : "497072cf351fe07974dec1b7a5eddcd08ca83ef0405e71f298719676dd64ec49",
+  "originHash" : "35cd51981cba12a3d85c700159cf83e4fa564f6b71a2aa4f787db87f17319d4b",
   "pins" : [
     {
       "identity" : "allocatedunfairlock",
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kyome22/SystemInfoKit.git",
       "state" : {
-        "revision" : "e667b2297c8d39042965fe7aaf9e8cafbe79ba85",
-        "version" : "8.0.0"
+        "revision" : "271bd3a558aee756d150fdc7a1bc21489c4560b7",
+        "version" : "8.1.0"
       }
     }
   ],
